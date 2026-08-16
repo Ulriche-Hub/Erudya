@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, Smartphone, Sparkles, BookOpen } from 'lucide-react';
+import { ArrowRight, Smartphone, BookOpen } from 'lucide-react';
 
 const Hero = () => {
   return (
@@ -16,16 +16,6 @@ const Hero = () => {
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-8">
           {/* Text Content */}
           <div className="flex-1 text-center lg:text-left z-10">
-            <motion.div 
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5 }}
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-50 text-primary-600 font-medium text-sm mb-6 border border-primary-100"
-            >
-              <Sparkles className="w-4 h-4" />
-              <span>La nouvelle façon d'apprendre</span>
-            </motion.div>
-            
             <motion.h1 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}

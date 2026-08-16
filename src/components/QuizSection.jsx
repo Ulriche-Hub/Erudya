@@ -43,16 +43,6 @@ const QuizSection = () => {
           
           {/* Text Content */}
           <div className="flex-1 lg:pr-10 text-center lg:text-left">
-            <motion.div 
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-rose-50 text-rose-600 font-medium text-sm mb-6 border border-rose-100"
-            >
-              <BrainCircuit className="w-4 h-4" />
-              <span>Apprentissage interactif</span>
-            </motion.div>
-            
             <motion.h2 
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
